@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    :root {
+        /* Light Mode - Clean Neutral */
+        --color-primary: #ffffff;
+        --color-secondary: #f5f5f5;
+        /* Neutral 100 */
+        --color-text-main: #171717;
+        /* Neutral 900 */
+        --color-text-muted: #737373;
+        /* Neutral 500 */
+    }
+
+    .dark {
+        /* Dark Mode - Professional Deep Black */
+        --color-primary: #050505;
+        /* Deep Black */
+        --color-secondary: #121212;
+        /* Dark Grey Surface */
+        --color-text-main: #f5f5f5;
+        /* Neutral 100 */
+        --color-text-muted: #a3a3a3;
+        /* Neutral 400 */
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        @apply bg-primary text-main font-sans overflow-x-hidden transition-colors duration-300;
+    }
+}
+
+/* Custom Scrollbar - Neutral */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-primary);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-text-muted);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-text-main);
+}
